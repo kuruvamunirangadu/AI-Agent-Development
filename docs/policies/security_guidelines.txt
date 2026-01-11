@@ -1,0 +1,24 @@
+Security Guidelines
+===================
+
+Purpose
+-------
+These guidelines outline baseline security practices all product teams must follow during development and operations.
+
+Access Control
+--------------
+- Enforce least privilege through role-based access control.
+- Review privileged accounts quarterly.
+- Audit API keys every 90 days; deactivate unused credentials.
+
+Secure Development
+------------------
+- Run static analysis in CI for every merge request.
+- Require code reviews from at least one security champion for high-risk modules.
+- Store secrets in the managed secrets vault. Local `.env` files may not be committed to source control.
+
+Incident Response
+-----------------
+- Page the on-call security engineer for suspected breaches.
+- Document incidents within four hours using the incident portal.
+- Conduct post-incident reviews within seven days, capturing lessons learned and remediation owners.

@@ -1,0 +1,24 @@
+Support Escalation Playbook
+===========================
+
+Tier Definitions
+----------------
+- Tier 1: Customer success reps handle common how-to questions and minor configuration issues.
+- Tier 2: Technical support specialists troubleshoot integrations, data sync, and performance concerns.
+- Tier 3: Engineering responders address defects, outages, and security incidents.
+
+Escalation Steps
+----------------
+1. Tier 1 creates a ticket with reproduction steps and impact assessment.
+2. If no resolution in two business hours or customer impact is critical, promote to Tier 2.
+3. Tier 2 engages Tier 3 via the incident bridge for system-wide problems or confirmed bugs.
+
+Communication Cadence
+---------------------
+- Provide customer updates every hour during ongoing incidents.
+- Document workarounds and resolutions in the knowledge base within 24 hours.
+
+Metrics
+-------
+- Mean time to acknowledgement (MTTA): target under 15 minutes.
+- Mean time to resolution (MTTR): target under four hours for high severity tickets.

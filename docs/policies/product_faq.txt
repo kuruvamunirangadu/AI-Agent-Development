@@ -1,0 +1,18 @@
+Product FAQ
+==========
+
+Overview
+--------
+Our flagship SaaS platform helps marketing teams automate campaign workflows and measure attribution. The service is delivered as a multi-tenant cloud application with weekly feature releases.
+
+Frequently Asked Questions
+--------------------------
+1. What support tiers exist?
+   - Standard support offers 24-hour response time on business days.
+   - Premium support guarantees responses within four hours, 24/7.
+2. Does the product integrate with CRM systems?
+   - Native connectors exist for Salesforce, HubSpot, and Microsoft Dynamics 365.
+3. How is data retained?
+   - Campaign interaction data is retained for 24 months. Deleted customer records are permanently removed after 30 days.
+4. Is single sign-on available?
+   - SSO is available via SAML 2.0 and OpenID Connect providers.

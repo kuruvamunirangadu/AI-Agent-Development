@@ -1,0 +1,20 @@
+Remote Work Policy
+===================
+
+Overview
+--------
+Associates may work remotely up to three days per week. Eligibility requires completion of onboarding training and manager approval.
+
+Core Requirements
+-----------------
+1. Employees must be available online from 9:00 to 17:00 in their local timezone.
+2. All meetings should remain on camera unless exempted by the meeting host.
+3. Sensitive data must only be accessed via company-managed devices with active endpoint protection.
+
+Equipment Support
+-----------------
+The company provides a one-time stipend of $600 for monitors, ergonomic peripherals, or high-speed internet upgrades.
+
+Security
+--------
+Employees must use the corporate VPN for all connections. Credentials must never be shared.
